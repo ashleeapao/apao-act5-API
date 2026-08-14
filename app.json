@@ -4,7 +4,6 @@
     "slug": "apao-act5-API",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
     "scheme": "apaoact5api",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
